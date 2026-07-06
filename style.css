@@ -1,0 +1,311 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    color: brown;
+    font-size: 50px;
+}
+
+p {
+    font-size: 25px;
+    color: green;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+button:hover {
+    background-color: green;
+    cursor: pointer;
+}
+
+.navbar {
+    background-color: brown;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: yellow;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+    background-color: lightgoldenrodyellow;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: brown;
+}
+
+.hero p {
+    font-size: 20px;
+    color: black;
+}
+
+.hero button {
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.hero img {
+    width: 600px;
+    border-radius: 20 px;
+    margin-top: 20px;
+    box-shadow: 0 0 20px gray;
+}
+ .menu {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.card {
+    display: inline-block;
+    width: 220px;
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.card button {
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.card button:hover {
+    background-color: green;
+}
+
+.card img {
+    width: 180px;
+    height: 120px;
+    border-radius: 10px;
+}
+
+.contact {
+    background-color: white;
+    width: 70%; 
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;  
+}
+
+.review {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contact-form{
+    text-align:center;
+    margin-top:40px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:300px;
+    padding:10px;
+    border:1px solid gray;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-fprm textarea{
+    height:100px;
+}
+
+.contact-form button{
+    background: brown;
+    color: white;
+    padding:12px 25px;
+    border: none;
+    border-radius:8px;
+}
+
+.footer{
+    background-color:brown;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+.footer p{
+    color:white;
+    font-size:18px;
+}
+
+.footer h3{
+    color:white;
+}
+
+.about{
+    background:white;
+    width:80%;
+    margin:40px auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+}
+
+.about img{
+    width:250px;
+    border-radius:50%;
+}
+
+.about h3{
+    color:brown;
+    font-size:30px;
+}
+
+.about p{
+    color:#333;
+    font-size:20px;
+}
+
+.gallery{
+    text-align:center;
+    margin:40px;
+}
+
+.gallery img{
+    width:220px;
+    height:150px;
+    margin:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+.navbar input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+#cart{
+    color:white;
+    font-size:20px;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.order{
+    width: 60%;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 0 15px gray;
+    text-align: center;
+}
+
+.order h2{
+
+    color: brown;
+}
+
+.order input,
+.order select{
+     width: 80%;
+     padding: 12px;
+     font-size: 16px;
+     border: 1px solid gray;
+     border-radius: 8px;
+}
+
+.order button{
+    background: brown;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.order button:hover{
+    background: green;
+}
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
+
+#bill{
+    font-size:25px;
+    color:green;
+    font-weight:bold;
+    text-align:center;
+}
+
+.dark{
+    background-color:#222;
+    color:white;
+}
+
+.dark .card{
+    background:#333;
+    color:white;
+}
+
+.dark .order{
+    background:#333;
+    color:white;
+}
+
+.dark .contact{
+    color:white;
+}
+
+.dark .footer{
+    background:black;
+}

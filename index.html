@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dilip Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+
+         <input type="text" placeholder="Search Food...">
+
+         <span id="cart">🛒 Cart: 0</span>
+
+         <button onclick="darkMode()">🌙 Dark Mode</button>
+</div>
+
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h2>Welcome to Dilip Restaurant</h2>
+
+        <p>Fresh Food | Fast Service | Best Taste</p>
+
+        <button>Order Food</button>
+
+        <br><br>
+
+       <img id="slider" src="food.jpg.png.png" alt="Restaurant">
+       
+    </div>
+
+    <!-- Menu -->
+    <h2>🍽️ Our Popular Menu</h2>
+
+    <div class="menu">
+
+        <div class="card">
+            <img src="pizza.jpg.jpg" width="180">
+            <h3>🍕 Pizza</h3>
+            <p>Price: Rs250</p>
+            <button onclick="addToCart('Pizza')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="burger.jpg.jpg"width="180">
+            <h3>🍔 Burger</h3>
+            <p>Price: Rs120</p>
+            <button onclick="addToCart('Burger')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="drink.jpg..jpg" width="180"
+            <h3>🥤 Cold Drink</h3>
+            <p>Price: Rs50</p>
+            <button onclick="addToCart('Cold Drink')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="fries.jpg.jpg" alt="French Fries">
+            <h3>🍟 French Fries</h3>
+            <p>Rs 150</p>
+            <button onclick="addToCart('French Fries')">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="coffee.jpg.jpg" alt="Coffee">
+            <h3>☕ Coffee</h3>
+            <p>Rs 80</p>
+            <button onclick="addToCart('Coffee')">Buy Now</button>
+         </div>
+
+        <div class="card">
+            <img src="icecream.jpg.jpg" alt="Ice Cream">
+            <h3>🍨 Ice Cream</h3>
+            <p>Rs 100</p>
+            <button onclick="addToCart('Ice Cream')">Buy Now</button>
+        </div>
+
+        <h2>📞 Contact Us</h2>
+
+        <div class="contact</div>">
+            <input type="text" placeholder="Search Food...">
+
+            <p><b>📍 Address:</b> Malangwa, Sarlahi, Nepal</p>
+
+        <p><b>📞 Phone:</b> +977 9801972356</p>
+
+        <h2>⭐ Customer Reviews</h2>
+
+        <h2>📝 Contact Form</h2>
+
+<div class="contact-form">
+
+    <input type="text" placeholder="Enter Your Name">
+
+    <br><br>
+
+    <input type="email" placeholder="Enter Your Email">
+
+    <br><br>
+
+    <textarea placeholder="Write Your Message"></textarea>
+
+    <br><br>
+
+    <button>Send Message</button>
+
+</div>
+
+<div class="reviews">
+
+    <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Very Delicious Food!</p>
+    </div>
+
+    <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Best Restaurant in Malangwa.</p>
+    </div>
+
+    <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>Fast Service & Friendly Staff.</p>
+    </div>
+
+</div>
+        
+     <p><b>📧 Email:</b> diliprestaurant@gmail.com</p>
+
+    
+    </div>
+
+    <h2>👨‍🍳 About Us</h2>
+
+<div class="about">
+
+    <h2>📸 Food Gallery</h2>
+
+<div class="gallery">
+
+    <img src="pizza.jpg.jpg" alt="Pizza">
+
+    <img src="burger.jpg.jpg" alt="Burger">
+
+    <img src="drink.jpg..jpg" alt="Cold Drink">
+
+    <img src="fries.jpg.jpg"   alt="fries" 
+
+
+</div>
+
+    <h3>Welcome to Dilip Restaurant</h3>
+
+    <p>
+        We serve fresh, tasty and healthy food.
+        Our goal is to make every customer happy with
+        delicious meals and excellent service.
+    </p>
+
+</div>
+
+   <footer class="footer">
+
+    <h3>Dilip Restaurant</h3>
+
+    <p>📍 Malangwa, Sarlahi, Nepal</p>
+
+    <p>📞 +977 9801972356</p>
+
+    <p>📧 diliprestaurant@gmail.com</p>
+
+    <section class="order">
+    <h2>🍽️ Order Food</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name"><br><br>
+
+        <input type="tel" placeholder="Phone Number"><br><br>
+
+        <select>
+            <option>Pizza</option>
+            <option>Burger</option>
+            <option>Cold Drink</option>
+   <     </select><br><br>
+
+        <button type="button" oneclick()">Place Order</button>
+    </form>
+</section>
+
+<footer>
+    <!-- Footer content -->
+</footer>
+
+    <script src="script.js"></script>
+
+    <a href="https://wa.me/9779801972356" class="whatsapp-btn" target="_blank">
+    💬 Order on WhatsApp
+
+   <h2>💰 Total Bill</h2>
+
+<p id="bill">Total: Rs 0</p>
+
+<button onclick="showBill()">Calculate Bill</button>
+
+</a>
+
+<script src="script.js"></script>
+
+</body>
+
+</html> 
